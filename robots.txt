@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andrewshillingnu.github.io/web-ssl-mk-com/sitemap.xml
